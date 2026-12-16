@@ -1,5 +1,5 @@
 # Write a program to create a text file and write some content to it, using file functions like open() and write().
-with open("student_grades.txt", "w+") as file:
+with open("student_movie.txt", "w+") as file:
     file.write("\nBasanti: Nahi Nachegi\n")
     file.write("Gabbar: Kese Nahin nachegi\n")
     file.write("Veeru: Main Bhi Nahi Nachunga\n")
